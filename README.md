@@ -11,9 +11,9 @@ It also publishes telemetry and receives remote commands from **ThingsBoard IoT 
 - Baseline calibration for stable detection.
 - Multi-level flame severity (L0–L3).
 - Buzzer/LED alerts:
-  - **L0**: idle  
-  - **L1**: slow beep  
-  - **L2**: faster beep  
+  - **L0**: slow beep (every 3s)  
+  - **L1**: faster beep (every 2s)  
+  - **L2**: faster beep (every 1s)  
   - **L3**: continuous alarm  
 - Wi-Fi connectivity with auto-reconnect.
 - MQTT telemetry to **ThingsBoard Cloud**.
